@@ -28,5 +28,7 @@ Descriptions of all the DB2 files are available here.
 * Player::SendSpellScene()
 
 TODO: 
+
 Discuss keywords
+
 Discuss the other scene-handling functions in Player
