@@ -17,8 +17,8 @@ Note that just because a scene script is in the db2 does _not_ mean it is used i
 * Members are ordered in SceneScript or SceneScriptPackageMember (not sure which takes precedence)
 * Members are assigned to packages in SceneScriptPackageMember
 * Packages are given names in SceneScriptPackage (not sure where this is used)
-* Packages are assigned MiscValues, which are used to activate each package, in scene_scripts. 
-* Also in scene_scripts, packages may be assigned a script that runs when the package code sends certain keywords to the server.
+* Packages are assigned MiscValues, which are used to activate each package, in spell_scene. 
+* Also in spell_scene, packages may be assigned a script that runs when the package code sends certain keywords to the server.
 
 Descriptions of all the DB2 files are available here.
 
