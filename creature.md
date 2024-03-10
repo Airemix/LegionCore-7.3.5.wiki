@@ -1,3 +1,5 @@
+### scale
+From the Trinitycore wiki: If non-zero, this field defines the size of how the model of the creature appears ingame. If zero, it will use default model size taken from CreatureDisplayInfo.CreatureModelScale
 
 ### npcflag
 
