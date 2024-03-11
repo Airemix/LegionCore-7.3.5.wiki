@@ -8,6 +8,7 @@ A conversation is generally a verbal exchange between NPCs, where each speaks at
 * Some (not all) of these lines are organized into conversations in conversation_data
 * The creatures used in each conversation are usually identified in conversation_creature
 * Some conversations are in conversation_actor, but I'm not sure why they are placed there
+* Some conversations are placed in the world in the table conversation
 
 ### Activating
 
